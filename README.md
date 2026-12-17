@@ -1,4 +1,3 @@
-### About me
 hey there, im David a Software Engineer and CS student interested in software and building beautiful things, with great impact on todays world. I like to build things, learn and share.
 
 ### Projects
